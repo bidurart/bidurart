@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bidur Art | Portfolio</title>
+    <meta name="description"
+        content="Explore the artistic works of Bidur Poudel - Paintings, Sculptures, and Photography.">
+    <meta name="theme-color" content="#fdfbf7">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Bidur Art | Portfolio">
+    <meta property="og:description"
+        content="Explore the artistic works of Bidur Poudel - Paintings, Sculptures, and Photography.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="/assets/paintings/painting-1.jpeg">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Bidur Art | Portfolio">
+    <meta name="twitter:description"
+        content="Explore the artistic works of Bidur Poudel - Paintings, Sculptures, and Photography.">
+    <meta name="twitter:image" content="/assets/paintings/painting-1.jpeg">
+
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:wght@400;700&display=swap"
+        rel="stylesheet">
+  <script type="module" crossorigin src="/assets/main-DhdSnBVS.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/main-CiGofiXf.css">
+</head>
+
+<body>
+    <nav>
+        <a href="/" class="logo">Bidur Poudel</a>
+        <button id="mobile-menu-toggle" aria-label="Toggle Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/portfolio.html" class="active">Portfolio</a>
+            <a href="/contact.html">Contact</a>
+            <button id="theme-toggle" aria-label="Toggle Theme">
+                <svg class="theme-icon sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                <svg class="theme-icon moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+                <svg class="theme-icon auto" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                    <line x1="8" y1="21" x2="16" y2="21"></line>
+                    <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <header class="portfolio-header">
+        <h1>Selected Works</h1>
+        <p>A collection of my artistic journey.</p>
+    </header>
+
+    <div class="category-nav">
+        <button class="category-link active" data-filter="all">All</button>
+        <button class="category-link" data-filter="paintings">Paintings</button>
+        <button class="category-link" data-filter="sculpture">Sculpture</button>
+        <button class="category-link" data-filter="photograph">Photography</button>
+    </div>
+
+    <section id="paintings" class="gallery-section">
+        <h2 class="gallery-title">Paintings</h2>
+        <div class="gallery-grid" data-category="paintings" data-count="43" data-prefix="painting">
+            <!-- Injected via JS -->
+        </div>
+    </section>
+
+    <section id="sculpture" class="gallery-section">
+        <h2 class="gallery-title">Sculpture</h2>
+        <div class="gallery-grid" data-category="sculpture" data-count="27" data-prefix="sculpture">
+            <!-- Injected via JS -->
+        </div>
+    </section>
+
+    <section id="photograph" class="gallery-section">
+        <h2 class="gallery-title">Photography</h2>
+        <div class="gallery-grid" data-category="photograph" data-count="9" data-prefix="photo">
+            <!-- Injected via JS -->
+        </div>
+    </section>
+
+    <button id="back-to-top" title="Back to Top">↑</button>
+
+</body>
+
+</html>
